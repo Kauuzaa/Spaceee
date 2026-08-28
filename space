@@ -5,7 +5,7 @@ body {
 
 #outer.wrapper {
   background-color: #302044;
-  background-image: url("YOUR-IMAGE-URL-HERE");
+  background-image: url("WhatsApp Image 2026-08-17 at 21.06.02.jpeg");
   background-repeat: repeat;
   background-size: 480px auto;
   background-position: center top;
